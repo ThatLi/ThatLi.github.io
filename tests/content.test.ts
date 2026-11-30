@@ -16,6 +16,10 @@ test('published content has a CV, usable contacts, and complete entries', () => 
     assert.ok(project.name.trim())
     assert.ok(project.details.length > 0)
     if (project.url) assert.equal(new URL(project.url).protocol, 'https:')
+    if (project.video) {
+      assert.match(project.video.youtubeId, /^[A-Za-z0-9_-]{11}$/)
+      assert.ok(project.video.title.trim() && project.video.caption.trim())
+    }
     if (project.showcase) {
       assert.equal(new URL(project.showcase.url).protocol, 'https:')
       assert.ok(project.showcase.title.trim() && project.showcase.summary.trim() && project.showcase.recognition.trim())

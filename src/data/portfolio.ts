@@ -29,6 +29,7 @@ export interface Project {
   url?: string
   images?: PortfolioImage[]
   diagrams?: PortfolioImage[]
+  video?: { youtubeId: string; title: string; caption: string }
   showcase?: {
     title: string
     summary: string
@@ -105,13 +106,16 @@ export const portfolio: Portfolio = {
         url: 'https://uvents.nus.edu.sg/event/28th-steps/module/CP3108/project/3',
       },
       images: [{
-        file: 'images/source-academy.webp',
-        alt: 'Source Academy artwork depicting students and characters in a futuristic computing academy.',
-        width: 1440, height: 810,
-        caption: 'Source Academy · Artwork from the frontend repository',
-        credit: { label: 'Source Academy', url: 'https://github.com/source-academy/frontend/blob/master/src/assets/academy_background.jpg' },
-        license: { label: 'Apache 2.0', url: 'images/source-academy-LICENSE.txt' },
+        file: 'images/source-academy-team.jpg',
+        alt: 'CP3108 project team posing together beside the CSE Machine and other project posters at the STePs showcase.',
+        width: 1280, height: 960,
+        caption: 'CP3108 team · STePs project showcase',
       }],
+      video: {
+        youtubeId: 'kKRA6_Xpvvk',
+        title: 'CSE Environment Diagrams project demo',
+        caption: 'CSE Environment Diagrams · Project demo',
+      },
       diagrams: [
         {
           file: 'images/source-academy-central-alignment.webp',
@@ -131,6 +135,30 @@ export const portfolio: Portfolio = {
       details: [
         'Implemented an alternative program visualization in React and TypeScript to improve readability for students.',
         'Collaborated across operational teams on feature development, in-depth documentation, and regression testing.',
+      ],
+    },
+    {
+      name: 'beans&beats Queue',
+      summary: 'A browser-based order and pickup queue application for the beans&beats charity coffee booth at Christmas Together 2026. The team built tools for counter orders, barista queues, guest QR tracking, and daily sales reporting.',
+      context: 'Charity coffee booth · Project planning & team coordination',
+      period: 'October 2026 – November 2026',
+      technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Supabase', 'Codex'],
+      url: 'https://github.com/bnb-qms/beans-beats-qms',
+      video: {
+        youtubeId: 'NWzN4y9Nonw',
+        title: 'beans&beats Queue application demo',
+        caption: 'beans&beats Queue · Application demo',
+      },
+      images: [{
+        file: 'images/beans-beats-team.jpg',
+        alt: 'beans&beats pickup scanner showing five teammates in the camera preview, beside a ready-for-pickup board with no orders ready.',
+        width: 1280, height: 831,
+        caption: 'beans&beats team · Pickup scanner screen',
+      }],
+      details: [
+        'Focused primarily on project planning and organizing the team, with Codex used as the main tool for building the application.',
+        'Contributed guest QR tracking with live order-status updates and accessible pickup alerts, allowing customers to follow their orders without creating an account.',
+        'Contributed staff workspace access checks and session handling, and refined shared navigation, spacing, and controls across the application.',
       ],
     },
     {

@@ -127,6 +127,7 @@ a, summary { -webkit-tap-highlight-color: #345b4930; touch-action: manipulation;
 .project-featured .project-content > .project-gallery { max-width: 512px; }
 .project-diagrams { margin-top: var(--space-6); }
 .portfolio-figure { min-width: 0; margin: 0; }
+.project-video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 1px solid var(--color-line); border-radius: var(--radius-small); }
 .image-link { position: relative; display: block; overflow: hidden; border: 1px solid var(--color-line); border-radius: var(--radius-small); background: var(--color-tint); }
 .portfolio-figure img { display: block; width: 100%; height: auto; }
 .image-expand { position: absolute; right: var(--space-2); bottom: var(--space-2); display: grid; place-items: center; width: 28px; height: 28px; border-radius: var(--radius-small); background: var(--color-background); color: var(--color-accent); }

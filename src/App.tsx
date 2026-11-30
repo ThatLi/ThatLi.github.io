@@ -121,7 +121,13 @@ export function App() {
                 {project.summary && <p className="project-summary">{project.summary}</p>}
                 {project.showcase && <h4 className="eyebrow project-contributions">My contributions</h4>}
                 <ul className="detail-list">{project.details.map((detail) => <li key={detail}>{detail}</li>)}</ul>
-                {project.images && project.images.length > 0 && <div className="project-gallery">{project.images.map((image) => <PortfolioFigure key={image.file} image={image} />)}</div>}
+                {(project.images?.length || project.video) && <div className="project-gallery">
+                  {project.images?.map((image) => <PortfolioFigure key={image.file} image={image} />)}
+                  {project.video && <figure className="portfolio-figure">
+                    <iframe className="project-video" style={project.images?.[0] ? { aspectRatio: `${project.images[0].width} / ${project.images[0].height}` } : undefined} src={`https://www.youtube-nocookie.com/embed/${project.video.youtubeId}`} title={project.video.title} width="560" height="315" loading="lazy" referrerPolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen />
+                    <figcaption><span>{project.video.caption}</span></figcaption>
+                  </figure>}
+                </div>}
                 {project.url && <a className={project.showcase ? 'button button-primary project-repository' : 'text-link'} href={project.url}>View {project.name} repository <Arrow diagonal /></a>}
                 {project.showcase && <details className="project-showcase">
                   <summary>Project highlight: {project.showcase.title}</summary>
