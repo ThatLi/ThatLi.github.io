@@ -119,6 +119,8 @@ a, summary { -webkit-tap-highlight-color: #345b4930; touch-action: manipulation;
 .project-summary { margin-block: var(--space-4) var(--space-5); color: var(--color-muted); font-size: 0.9375rem; }
 .project-summary, .project-content > .detail-list { max-width: 70ch; }
 .project-contributions { margin-bottom: var(--space-4); color: var(--color-accent); }
+.project-section { max-width: 70ch; margin-top: var(--space-5); }
+.project-section h4 { color: var(--color-accent); font-size: 1rem; line-height: 1.5; }
 .tags { display: flex; flex-wrap: wrap; gap: var(--space-2); list-style: none; }
 .tags li { border: 1px solid #345b4930; padding: var(--space-1) var(--space-3); border-radius: var(--radius-pill); color: var(--color-accent); font-size: 0.75rem; }
 .text-link { display: inline-flex; gap: min(var(--space-4), 16px); align-items: center; max-width: 100%; min-height: 44px; margin-top: var(--space-4); font-size: var(--text-small); font-weight: 600; color: var(--color-accent); overflow-wrap: anywhere; }

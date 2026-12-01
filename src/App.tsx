@@ -120,7 +120,11 @@ export function App() {
                 </div>
                 {project.summary && <p className="project-summary">{project.summary}</p>}
                 {project.showcase && <h4 className="eyebrow project-contributions">My contributions</h4>}
-                <ul className="detail-list">{project.details.map((detail) => <li key={detail}>{detail}</li>)}</ul>
+                {project.details.length > 0 && <ul className="detail-list">{project.details.map((detail) => <li key={detail}>{detail}</li>)}</ul>}
+                {project.sections?.map((section) => <div className="project-section" key={section.title}>
+                  <h4>{section.title}</h4>
+                  {section.paragraphs.map((paragraph) => <p className="project-summary" key={paragraph}>{paragraph}</p>)}
+                </div>)}
                 {(project.images?.length || project.video) && <div className="project-gallery">
                   {project.images?.map((image) => <PortfolioFigure key={image.file} image={image} />)}
                   {project.video && <figure className="portfolio-figure">

@@ -14,7 +14,11 @@ test('published content has a CV, usable contacts, and complete entries', () => 
   }
   for (const project of portfolio.projects) {
     assert.ok(project.name.trim())
-    assert.ok(project.details.length > 0)
+    assert.ok(project.details.length > 0 || (project.sections?.length ?? 0) > 0)
+    for (const section of project.sections ?? []) {
+      assert.ok(section.title.trim())
+      assert.ok(section.paragraphs.length > 0 && section.paragraphs.every((paragraph) => paragraph.trim()))
+    }
     if (project.url) assert.equal(new URL(project.url).protocol, 'https:')
     if (project.video) {
       assert.match(project.video.youtubeId, /^[A-Za-z0-9_-]{11}$/)

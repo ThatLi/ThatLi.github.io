@@ -27,6 +27,7 @@ export interface Project {
   technologies: string[]
   details: string[]
   url?: string
+  sections?: { title: string; paragraphs: string[] }[]
   images?: PortfolioImage[]
   diagrams?: PortfolioImage[]
   video?: { youtubeId: string; title: string; caption: string }
@@ -186,6 +187,36 @@ export const portfolio: Portfolio = {
         'Collaborated in a five-person team to extend an existing Java application into a desktop application for private tutors to manage student profiles and schedule lessons.',
         'Designed JavaFX interfaces using Figma, implementing reusable student cards, summary feedback, command controls, and interactive help windows.',
         'Maintained user guides, developer documentation, and UML diagrams explaining application behaviour and implementation decisions.',
+      ],
+    },
+    {
+      name: 'Outlook–SoCLaaS Triage',
+      context: 'Personal productivity · AI agent driven development',
+      period: 'October 2026 – Present',
+      technologies: ['Python', 'SoCLaaS LLM API', 'SQLite', 'Telegram Bot API', 'TypeScript', 'Cloudflare Workers and D1'],
+      url: 'https://github.com/ThatLi/outlook-soclaas-triage',
+      details: [],
+      sections: [
+        {
+          title: 'Exploring AI agent driven development through a personal productivity tool',
+          paragraphs: [
+            'I built this application to manage a busy Outlook inbox while experimenting with giving an AI coding agent broad autonomy over implementation. Previously, I had limited AI assistance mainly to navigating codebases and fixing bugs.',
+            'The application integrates SoCLaaS’s LLM API to classify eligible Outlook emails and extract summaries, action items, urgency, and deadlines. Results are validated against a structured schema, stored in SQLite, and delivered as daily Telegram briefs. Telegram commands support task management, with an optional Cloudflare backend keeping published tasks accessible while my computer is offline.',
+          ],
+        },
+        {
+          title: 'Directing the agent',
+          paragraphs: [
+            'I used Codex as the primary coding agent, guiding implementation through detailed prompts and feedback. I retained responsibility for manual code review, pull request creation, service configuration, and testing the deployed application.',
+            'One recurring challenge was preserving Telegram message cleanup. The agent repeatedly regressed behavior intended to remove temporary command-status messages. After discovering inconsistencies during everyday use, I directed it to establish a persistent behavior policy backed by lifecycle tests, making the requirement explicit and verifiable across future changes.',
+          ],
+        },
+        {
+          title: 'Outcome and lessons',
+          paragraphs: [
+            'I now use the application regularly to keep large numbers of Outlook emails manageable. The experience expanded my confidence in AI agents and taught me that effective direction requires more than an initial prompt: clear acceptance criteria, hands-on testing, and lasting checks are essential to maintaining the intended behavior.',
+          ],
+        },
       ],
     },
     {
