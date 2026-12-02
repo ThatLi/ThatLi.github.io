@@ -3,6 +3,7 @@ export interface PortfolioImage {
   alt: string
   width: number
   height: number
+  previewWidth?: number
   caption: string
   credit?: { label: string; url: string }
   license?: { label: string; url: string }
@@ -199,6 +200,7 @@ export const portfolio: Portfolio = {
         file: 'images/outlook-triage-telegram-brief.png',
         alt: 'Outlook triage daily brief in Telegram showing 25 open tasks grouped by urgency, upcoming deadlines, informational emails, recent activity, and news.',
         width: 726, height: 985,
+        previewWidth: 320,
         caption: 'Outlook–SoCLaaS Triage · Telegram daily brief',
       }],
       details: [],

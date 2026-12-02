@@ -18,7 +18,7 @@ function Arrow({ diagonal = false }: { diagonal?: boolean }) {
 function PortfolioFigure({ image }: { image: PortfolioImage }) {
   const url = `${import.meta.env.BASE_URL}${image.file}`
   return (
-    <figure className="portfolio-figure">
+    <figure className="portfolio-figure" style={image.previewWidth ? { maxWidth: image.previewWidth } : undefined}>
       <a className="image-link" href={url} target="_blank" rel="noopener noreferrer" aria-label={`Open full-size image: ${image.caption} (new tab)`}>
         <img src={url} alt={image.alt} width={image.width} height={image.height} loading="lazy" decoding="async" />
         <span className="image-expand" aria-hidden="true">↗</span>
@@ -121,10 +121,11 @@ export function App() {
                 {project.summary && <p className="project-summary">{project.summary}</p>}
                 {project.showcase && <h4 className="eyebrow project-contributions">My contributions</h4>}
                 {project.details.length > 0 && <ul className="detail-list">{project.details.map((detail) => <li key={detail}>{detail}</li>)}</ul>}
-                {project.sections?.map((section) => <div className="project-section" key={section.title}>
+                <div className={project.sections ? 'project-body project-body-with-aside' : 'project-body'}>
+                {project.sections && <div className="project-sections">{project.sections.map((section) => <div className="project-section" key={section.title}>
                   <h4>{section.title}</h4>
                   {section.paragraphs.map((paragraph) => <p className="project-summary" key={paragraph}>{paragraph}</p>)}
-                </div>)}
+                </div>)}</div>}
                 {(project.images?.length || project.video) && <div className="project-gallery">
                   {project.images?.map((image) => <PortfolioFigure key={image.file} image={image} />)}
                   {project.video && <figure className="portfolio-figure">
@@ -132,6 +133,7 @@ export function App() {
                     <figcaption><span>{project.video.caption}</span></figcaption>
                   </figure>}
                 </div>}
+                </div>
                 {project.url && <a className={project.showcase ? 'button button-primary project-repository' : 'text-link'} href={project.url}>View {project.name} repository <Arrow diagonal /></a>}
                 {project.showcase && <details className="project-showcase">
                   <summary>Project highlight: {project.showcase.title}</summary>

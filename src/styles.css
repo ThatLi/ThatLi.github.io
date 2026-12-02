@@ -125,8 +125,12 @@ a, summary { -webkit-tap-highlight-color: #345b4930; touch-action: manipulation;
 .tags li { border: 1px solid #345b4930; padding: var(--space-1) var(--space-3); border-radius: var(--radius-pill); color: var(--color-accent); font-size: 0.75rem; }
 .text-link { display: inline-flex; gap: min(var(--space-4), 16px); align-items: center; max-width: 100%; min-height: 44px; margin-top: var(--space-4); font-size: var(--text-small); font-weight: 600; color: var(--color-accent); overflow-wrap: anywhere; }
 .project-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: var(--space-4); margin-block: var(--space-5); }
-.project-content > .project-gallery { max-width: 48rem; }
-.project-featured .project-content > .project-gallery { max-width: 512px; }
+.project-body { display: contents; }
+.project-body > .project-gallery { max-width: 48rem; }
+.project-featured .project-body > .project-gallery { max-width: 512px; }
+@media (min-width: 1100px) {
+  .project-body-with-aside { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: var(--space-7); align-items: start; }
+}
 .project-diagrams { margin-top: var(--space-6); }
 .portfolio-figure { min-width: 0; margin: 0; }
 .project-video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 1px solid var(--color-line); border-radius: var(--radius-small); }
