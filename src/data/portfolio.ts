@@ -195,6 +195,12 @@ export const portfolio: Portfolio = {
       period: 'October 2026 – Present',
       technologies: ['Python', 'SoCLaaS LLM API', 'SQLite', 'Telegram Bot API', 'TypeScript', 'Cloudflare Workers and D1'],
       url: 'https://github.com/ThatLi/outlook-soclaas-triage',
+      images: [{
+        file: 'images/outlook-triage-telegram-brief.png',
+        alt: 'Outlook triage daily brief in Telegram showing 25 open tasks grouped by urgency, upcoming deadlines, informational emails, recent activity, and news.',
+        width: 726, height: 985,
+        caption: 'Outlook–SoCLaaS Triage · Telegram daily brief',
+      }],
       details: [],
       sections: [
         {

@@ -72,6 +72,7 @@ Images are served locally. Photos and diagrams use WebP; the scholarship letter 
 - `tuteedex-ui.webp`: [UI screenshot](https://github.com/AY2627S1-CS2103T-F13-2/tp/blob/master/docs/images/Ui.png) from the TuteeDex repository. `tuteedex-design.webp` is the owner's supplied design-board screenshot.
 - `mr-krabs-event.webp`: the owner's supplied Agnes OpenClaw hackathon group photo. Upstream OpenClaw showcase images are not used to represent Mr. Krabs.
 - `beans-beats-team.jpg`: the owner's supplied screenshot of the pickup scanner with the team visible in its camera preview, copied unchanged.
+- `outlook-triage-telegram-brief.png`: the owner's supplied Telegram daily brief screenshot, copied unchanged and displayed as a supplementary image for Outlook–SoCLaaS Triage.
 - `nus-asean-scholarship.png`: the owner's supplied scholarship offer letter, including its existing redactions. It is copied unchanged.
 - `steps-platinum-certificate.png`: the owner's supplied Platinum award certificate preview, copied unchanged. The separate NUS credential link remains available for verification.
 - `nus-product-club-logo.png` and `nus-game-development-group-logo.png`: the owner's supplied club logos, copied unchanged and displayed beside the respective organization names. Their metadata is in the `community` entries of the data file.
