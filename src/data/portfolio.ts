@@ -140,7 +140,7 @@ export const portfolio: Portfolio = {
       ],
     },
     {
-      name: 'beans&beats Queue',
+      name: 'beans&beats Queue Management System',
       summary: 'A browser-based order and pickup queue application for the beans&beats charity coffee booth at Christmas Together 2026. The team built tools for counter orders, barista queues, guest QR tracking, and daily sales reporting.',
       context: 'Charity coffee booth · Project planning & team coordination',
       period: 'October 2026 – November 2026',
@@ -148,8 +148,8 @@ export const portfolio: Portfolio = {
       url: 'https://github.com/bnb-qms/beans-beats-qms',
       video: {
         youtubeId: 'NWzN4y9Nonw',
-        title: 'beans&beats Queue application demo',
-        caption: 'beans&beats Queue · Application demo',
+        title: 'beans&beats Queue Management application demo',
+        caption: 'beans&beats Queue Management · Application demo',
       },
       images: [{
         file: 'images/beans-beats-team.jpg',
@@ -191,7 +191,7 @@ export const portfolio: Portfolio = {
       ],
     },
     {
-      name: 'Outlook–SoCLaaS Triage',
+      name: 'Outlook Triage x SoCLaaS',
       context: 'Personal productivity · AI agent driven development',
       period: 'October 2026 – Present',
       technologies: ['Python', 'SoCLaaS LLM API', 'SQLite', 'Telegram Bot API', 'TypeScript', 'Cloudflare Workers and D1'],
