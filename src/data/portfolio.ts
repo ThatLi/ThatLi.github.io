@@ -29,6 +29,7 @@ export interface Project {
   details: string[]
   url?: string
   sections?: { title: string; paragraphs: string[] }[]
+  galleryLayout?: 'aside' | 'below'
   images?: PortfolioImage[]
   diagrams?: PortfolioImage[]
   video?: { youtubeId: string; title: string; caption: string }
@@ -229,6 +230,7 @@ export const portfolio: Portfolio = {
     },
     {
       name: 'Mr. Krabs',
+      galleryLayout: 'below',
       context: 'Telegram scheduling bot',
       period: 'April 2026 – April 2026',
       technologies: ['Python', 'Telegram Bot API', 'Agnes 1.5 Pro'],
