@@ -234,6 +234,11 @@ export const portfolio: Portfolio = {
       technologies: ['OpenClaw API', 'Python'],
       url: 'https://github.com/ThatLi/openclaw-hackathon',
       images: [{
+        file: 'images/mr-krabs-telegram.png',
+        alt: 'MrKrabs Telegram bot creating a chore from a group-chat request and confirming a completed task.',
+        width: 625, height: 503,
+        caption: 'Mr. Krabs · Telegram task creation and completion',
+      }, {
         file: 'images/mr-krabs-event.webp',
         alt: 'Agnes OpenClaw hackathon participants gathered for a group photo in a lecture theatre.',
         width: 1800, height: 1020,
