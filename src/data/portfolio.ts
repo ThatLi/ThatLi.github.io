@@ -231,7 +231,7 @@ export const portfolio: Portfolio = {
       name: 'Mr. Krabs',
       context: 'Telegram scheduling bot',
       period: 'April 2026 – April 2026',
-      technologies: ['OpenClaw API', 'Python'],
+      technologies: ['Python', 'Telegram Bot API', 'Agnes 1.5 Pro'],
       url: 'https://github.com/ThatLi/openclaw-hackathon',
       images: [{
         file: 'images/mr-krabs-telegram.png',
@@ -244,9 +244,14 @@ export const portfolio: Portfolio = {
         width: 1800, height: 1020,
         caption: 'Agnes OpenClaw · Hackathon group photo',
       }],
-      details: [
-        'Built a Telegram bot using OpenClaw to distinguish conversational messages from scheduling requests and create tasks directly from group-chat interactions.',
-        'Coordinated interfaces with teammates responsible for scheduling and agent components.',
+      details: [],
+      sections: [
+        {
+          title: 'Overview',
+          paragraphs: [
+            'MrKrabs is an AI-powered Telegram task management bot developed for the 2026 Agnes Hackathon. Designed for student club committees, it turns everyday chat messages into task assignments and completion updates, reducing manual spreadsheet entry. Built with Python, the Telegram Bot API, and Agnes 1.5 Pro through ZenMux, it stores task records in a lightweight CSV file.',
+          ],
+        },
       ],
     },
   ],
